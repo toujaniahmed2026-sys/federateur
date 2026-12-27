@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sse-starlette
+pydantic>=2
+sqlalchemy[asyncio]
+asyncpg
+aiosqlite
+qdrant-client>=1.12
+rank-bm25
+sentence-transformers
+openai
+pymupdf

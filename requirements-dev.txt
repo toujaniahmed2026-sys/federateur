@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest
+httpx
+ruff
+ragas==0.2.15
+datasets

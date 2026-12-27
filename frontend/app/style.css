@@ -1,0 +1,8 @@
+body{margin:0;background:#eef2f0;color:#14231f;font:17px/1.6 Georgia,serif}
+main{max-width:46rem;margin:auto;padding:2rem 1rem}
+h1{font-size:2.6rem;margin:0}
+form{display:flex;gap:.5rem}input{flex:1;padding:.7rem;font:inherit;border:1px solid #14231f}
+button{font:inherit;padding:.5rem 1rem;background:#0b5d4b;color:#fff;border:0;cursor:pointer}
+article{white-space:pre-wrap}.cite{margin:.25rem;background:#fff;color:#0b5d4b;border:1px solid #0b5d4b;font-size:.85rem}
+aside{position:fixed;inset:0 0 0 auto;width:min(34rem,100%);overflow:auto;background:#fff;padding:1rem;box-shadow:-4px 0 20px #0003}
+pre{white-space:pre-wrap;font-size:.8rem}
