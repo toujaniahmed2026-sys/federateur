@@ -1,5 +1,5 @@
 # FinSight : RAG hybride sur rapports financiers réels
-PDF → découpage (enfant 1200 caractères, parent = page) → Qdrant (bge-m3) + BM25 → RRF → reranker → LLM → SSE → Next.js
+PDF → découpage (enfant 1200 caractères, parent = page) → Qdrant (all-MiniLM-L6-v2) + BM25 → RRF → reranker → LLM → SSE → Next.js
 
 ## Lancer
 Prérequis : Docker Desktop, environ 10 Go libres. Copier `.env.example` vers `.env`, puis `lancer.bat`.
